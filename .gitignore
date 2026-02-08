@@ -1,0 +1,176 @@
+# ====================================
+# 🐍 Python
+# ====================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# ====================================
+# 🗂️ IDEs y Editores
+# ====================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ====================================
+#  Datos y Output
+# ====================================
+
+# CSV files (descomenta si NO quieres trackear CSVs)
+# *.csv
+
+# Carpeta de output
+output/
+datos/output/
+*_modificado.csv
+*_procesado.csv
+
+# Archivos temporales
+temp/
+tmp/
+*.tmp
+
+# ====================================
+#  Logs y Reportes
+# ====================================
+
+*.log
+logs/
+*.log.*
+**/copia-reports/
+**/reports/
+**/copia-logs/
+
+# ====================================
+# 💻 Sistema Operativo
+# ====================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ====================================
+# 🔐 Seguridad
+# ====================================
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Credenciales
+*.key
+*.pem
+secrets.py
+config_local.py
+
+# ====================================
+#  Dependencias
+# ====================================
+
+# Poetry
+poetry.lock
+
+# Pipenv
+Pipfile.lock
+
+# ====================================
+# 🧪 Otros
+# ====================================
+
+# Archivos de backup
+*.bak
+*.swp
+*.swo
+*~
+
+# Archivos de configuración local
+local_settings.py
